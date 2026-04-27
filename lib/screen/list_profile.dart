@@ -21,7 +21,7 @@ class _ListProfileState extends State<ListProfile> {
           nama: "I Putu Bayu Gelgel Wiyantara $counter",
           nim: "123456789",
           bio: "Flutter Developer $counter",
-          deskripsi: "Seorang developer Flutter yang bersemangat dan kreatif.",
+          deskripsi033: "Seorang developer Flutter yang bersemangat dan kreatif.",
         )
       );
     });
