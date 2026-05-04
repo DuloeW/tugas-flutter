@@ -16,7 +16,7 @@ class MyApp extends StatelessWidget {
 
       title: 'Flutter Demo',
       theme: ThemeData(colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple)),
-      home: ListProfile(),
+      home: DetailProfile(nama: 'I Putu Bayu Gelgel Wiyantara', nim: '123456789', bio: 'Flutter Developer'),
     );
   }
 }
